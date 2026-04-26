@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.1049397022796-ppeq7kedah0jp81bl091pl1b822tq4qi</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>drikshathakur.fms</string>
+			</array>
+		</dict>
+	</array>
+	<key>GIDClientID</key>
+	<string>1049397022796-ppeq7kedah0jp81bl091pl1b822tq4qi.apps.googleusercontent.com</string>
+</dict>
+</plist>
